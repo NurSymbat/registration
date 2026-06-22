@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Регистрация | ksm.kz</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface-white": "#FFFFFF",
+                    "secondary-fixed": "#dee0ff",
+                    "surface-variant": "#e1e3e4",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f3f4f5",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#3c5f94",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#ccd2fd",
+                    "secondary": "#565c81",
+                    "on-surface": "#191c1d",
+                    "background": "#f8f9fa",
+                    "primary-fixed-dim": "#a8c8ff",
+                    "inverse-primary": "#a8c8ff",
+                    "tertiary-container": "#8d001d",
+                    "primary-container": "#1e4477",
+                    "secondary-fixed-dim": "#bec4ef",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed": "#ffdad9",
+                    "on-secondary-container": "#53597e",
+                    "on-primary-fixed": "#001b3c",
+                    "error": "#ba1a1a",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#2e3132",
+                    "on-background": "#191c1d",
+                    "on-surface-variant": "#43474f",
+                    "on-primary-container": "#90b2ec",
+                    "surface-bright": "#f8f9fa",
+                    "on-tertiary-fixed-variant": "#92001f",
+                    "primary-fixed": "#d6e3ff",
+                    "industrial-blue": "#1E4477",
+                    "surface-container-high": "#e7e8e9",
+                    "on-primary-fixed-variant": "#22477a",
+                    "on-tertiary-fixed": "#410008",
+                    "surface-container": "#edeeef",
+                    "on-secondary-fixed": "#12193a",
+                    "outline": "#737780",
+                    "alert-red": "#DC3545",
+                    "surface-dim": "#d9dadb",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#ff9293",
+                    "border-gray": "#DEE2E6",
+                    "tertiary": "#630012",
+                    "deep-navy": "#010527",
+                    "primary": "#002d5d",
+                    "tertiary-fixed-dim": "#ffb3b2",
+                    "on-error-container": "#93000a",
+                    "surface": "#f8f9fa",
+                    "on-secondary-fixed-variant": "#3e4568",
+                    "outline-variant": "#c3c6d1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-md": "16px",
+                    "margin-desktop": "40px",
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "container-max-width": "1200px",
+                    "margin-mobile": "16px",
+                    "stack-lg": "32px",
+                    "stack-sm": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .form-input-focus:focus {
+            outline: none;
+            border-color: #1E4477;
+            box-shadow: 0 0 0 2px rgba(30, 68, 119, 0.1);
+        }
+        .registration-card {
+            box-shadow: 0px 4px 12px rgba(1, 5, 39, 0.05);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky bg-surface-white border-b border-border-gray z-50">
+<div class="flex justify-between items-center h-16 px-margin-desktop max-w-container-max-width mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-industrial-blue cursor-pointer">
+                ksm.kz
+            </div>
+<nav class="hidden md:flex items-center space-x-stack-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-industrial-blue transition-colors" href="#">Главная</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-industrial-blue transition-colors" href="#">Услуги</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-industrial-blue transition-colors" href="#">О нас</a>
+</nav>
+<div class="flex items-center gap-stack-md">
+    <button
+        onclick="window.location.href='singin.html'"
+        class="font-label-md text-label-md text-industrial-blue hover:text-deep-navy transition-colors cursor-pointer active:opacity-80">
+        Войти
+    </button>
+</div>
+</div>
+</header>
+<!-- Main Registration Area -->
+<main class="flex-grow flex items-center justify-center py-stack-lg px-margin-mobile">
+<div class="w-full max-w-[480px] bg-surface-white border border-border-gray p-stack-lg rounded registration-card">
+<!-- Header Section -->
+<div class="text-center mb-stack-lg">
+<h1 class="font-headline-lg text-headline-lg text-deep-navy mb-unit">Создать аккаунт</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Добро пожаловать в промышленную экосистему ksm.kz</p>
+</div>
+<!-- Registration Form -->
+<form class="space-y-stack-md" id="registrationForm" onsubmit="return false;">
+<!-- Full Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="fullName">ФИО</label>
+<div class="relative">
+<input class="w-full h-11 px-4 border border-border-gray bg-surface-white font-body-sm text-body-sm form-input-focus transition-all rounded-lg" id="fullName" placeholder="Иван Иванов" required="" type="text"/>
+</div>
+</div>
+<!-- Email Address -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="email">Электронная почта</label>
+<input class="w-full h-11 px-4 border border-border-gray bg-surface-white font-body-sm text-body-sm form-input-focus transition-all rounded-lg" id="email" placeholder="example@mail.kz" required="" type="email"/>
+</div>
+<!-- Phone Number -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="phone">Номер телефона</label>
+<div class="relative flex">
+<span class="inline-flex items-center px-3 border border-r-0 border-border-gray bg-surface-container-low text-on-surface-variant text-body-sm rounded-l-lg">+7</span>
+<input class="w-full h-11 px-4 border border-border-gray bg-surface-white font-body-sm text-body-sm form-input-focus transition-all rounded-r-lg" id="phone" placeholder="(707) 000-00-00" required="" type="tel"/>
+</div>
+</div>
+<!-- Password -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-sm text-label-sm text-on-surface-variant" for="password">Пароль</label>
+<div class="relative">
+<input class="w-full h-11 px-4 border border-border-gray bg-surface-white font-body-sm text-body-sm form-input-focus transition-all rounded-lg" id="password" placeholder="••••••••" required="" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-industrial-blue" onclick="togglePassword()" type="button">
+<span class="material-symbols-outlined text-[20px]" id="passToggleIcon">visibility</span>
+</button>
+</div>
+<p class="font-label-sm text-label-sm text-outline">Минимум 8 символов</p>
+</div>
+<!-- CTA Button -->
+<button class="w-full h-12 bg-industrial-blue text-on-primary font-label-md text-label-md rounded-lg hover:bg-deep-navy transition-all duration-200 active:scale-[0.98] mt-stack-md" type="submit">
+                    Зарегистрироваться
+                </button>
+</form>
+<!-- Divider -->
+<div class="relative my-stack-lg">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-border-gray"></div>
+</div>
+<div class="relative flex justify-center text-label-sm">
+<span class="bg-surface-white px-stack-md text-on-surface-variant">или войти через</span>
+</div>
+</div>
+<!-- Social Sign-up -->
+<div class="grid grid-cols-2 gap-stack-md">
+<button class="flex items-center justify-center gap-2 h-11 border border-border-gray bg-surface-white hover:bg-surface-container-low transition-colors rounded-lg">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Google</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-11 border border-border-gray bg-surface-white hover:bg-surface-container-low transition-colors rounded-lg">
+<span class="material-symbols-outlined text-industrial-blue text-[20px]">corporate_fare</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ID</span>
+</button>
+</div>
+<!-- Sign In Link -->
+<div class="mt-stack-lg text-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Уже есть аккаунт? 
+                    <a class="text-industrial-blue font-bold hover:underline transition-all" href="singin.html">Войти</a>
+</p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-auto bg-surface-container-low border-t border-border-gray">
+<div class="flex flex-col md:flex-row justify-between items-center py-stack-lg px-margin-desktop max-w-container-max-width mx-auto gap-stack-md">
+<div class="flex flex-col md:flex-row items-center gap-stack-md">
+<div class="font-label-md text-label-md font-bold text-industrial-blue">ksm.kz</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">© 2024 ksm.kz. All rights reserved.</div>
+</div>
+<div class="flex gap-stack-lg">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-industrial-blue underline transition-all duration-200" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-industrial-blue underline transition-all duration-200" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-industrial-blue underline transition-all duration-200" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+<script>
+        function togglePassword() {
+            const passInput = document.getElementById('password');
+            const icon = document.getElementById('passToggleIcon');
+            if (passInput.type === 'password') {
+                passInput.type = 'text';
+                icon.textContent = 'visibility_off';
+            } else {
+                passInput.type = 'password';
+                icon.textContent = 'visibility';
+            }
+        }
+
+        // Simple Phone Masking simulation
+        const phoneInput = document.getElementById('phone');
+        phoneInput.addEventListener('input', function(e) {
+            let x = e.target.value.replace(/\D/g, '').match(/(\d{0,3})(\d{0,3})(\d{0,2})(\d{0,2})/);
+            e.target.value = !x[2] ? x[1] : '(' + x[1] + ') ' + x[2] + (x[3] ? '-' + x[3] : '') + (x[4] ? '-' + x[4] : '');
+        });
+
+        // Form Validation UI Feedback
+        document.getElementById('registrationForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email');
+            if (!email.value.includes('@')) {
+                email.classList.add('border-alert-red');
+                // Mocking an error feedback
+                let errorMsg = document.createElement('p');
+                errorMsg.className = 'font-label-sm text-label-sm text-alert-red mt-1';
+                errorMsg.textContent = 'Пожалуйста, введите корректный адрес почты';
+                if (!email.parentNode.querySelector('.text-alert-red')) {
+                    email.parentNode.appendChild(errorMsg);
+                }
+            } else {
+                alert('Регистрация успешно инициирована (Демо)');
+            }
+        });
+    </script>
+</body></html>

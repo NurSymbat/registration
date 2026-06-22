@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ksm.kz - Вход в аккаунт</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom outer glow for focus state from style guidance */
+        .input-focus-glow:focus {
+            box-shadow: 0 0 0 2px rgba(30, 68, 119, 0.1);
+            outline: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-on-surface": "#f0f1f2",
+                      "on-primary-fixed": "#001b3c",
+                      "industrial-blue": "#1E4477",
+                      "on-secondary-container": "#53597e",
+                      "surface-variant": "#e1e3e4",
+                      "secondary": "#565c81",
+                      "on-secondary-fixed": "#12193a",
+                      "surface-tint": "#3c5f94",
+                      "tertiary": "#630012",
+                      "on-error-container": "#93000a",
+                      "on-background": "#191c1d",
+                      "tertiary-container": "#8d001d",
+                      "surface-white": "#FFFFFF",
+                      "surface": "#f8f9fa",
+                      "inverse-surface": "#2e3132",
+                      "border-gray": "#DEE2E6",
+                      "primary-container": "#1e4477",
+                      "secondary-fixed-dim": "#bec4ef",
+                      "on-primary-fixed-variant": "#22477a",
+                      "on-tertiary-fixed-variant": "#92001f",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed": "#410008",
+                      "on-primary-container": "#90b2ec",
+                      "on-primary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "surface-bright": "#f8f9fa",
+                      "surface-container-highest": "#e1e3e4",
+                      "surface-container": "#edeeef",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb3b2",
+                      "on-secondary": "#ffffff",
+                      "surface-dim": "#d9dadb",
+                      "secondary-fixed": "#dee0ff",
+                      "outline": "#737780",
+                      "error-container": "#ffdad6",
+                      "secondary-container": "#ccd2fd",
+                      "inverse-primary": "#a8c8ff",
+                      "on-tertiary-container": "#ff9293",
+                      "primary-fixed-dim": "#a8c8ff",
+                      "tertiary-fixed": "#ffdad9",
+                      "surface-container-low": "#f3f4f5",
+                      "on-surface-variant": "#43474f",
+                      "primary": "#002d5d",
+                      "on-secondary-fixed-variant": "#3e4568",
+                      "primary-fixed": "#d6e3ff",
+                      "deep-navy": "#010527",
+                      "background": "#f8f9fa",
+                      "surface-container-lowest": "#ffffff",
+                      "alert-red": "#DC3545",
+                      "outline-variant": "#c3c6d1",
+                      "on-surface": "#191c1d",
+                      "surface-container-high": "#e7e8e9"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "stack-lg": "32px",
+                      "margin-desktop": "40px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "stack-md": "16px",
+                      "stack-sm": "8px",
+                      "container-max-width": "1200px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "label-md": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "body-sm": ["Inter"],
+                      "headline-xl": ["Inter"],
+                      "headline-lg-mobile": ["Inter"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface min-h-screen flex flex-col antialiased text-on-surface">
+<!-- TopNavBar (Shared Component) -->
+<header class="w-full top-0 sticky bg-surface-white border-b border-border-gray z-50">
+<div class="flex justify-between items-center h-16 px-margin-desktop max-w-container-max-width mx-auto">
+<div class="flex items-center gap-stack-md">
+<span class="font-headline-md text-headline-md font-bold text-industrial-blue cursor-pointer">ksm.kz</span>
+</div>
+<nav class="hidden md:flex gap-stack-lg items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-industrial-blue transition-colors cursor-pointer" href="#">Продукты</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-industrial-blue transition-colors cursor-pointer" href="#">Услуги</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-industrial-blue transition-colors cursor-pointer" href="#">О компании</a>
+<button
+    onclick="window.location.href='registration.html'"
+    class="bg-industrial-blue text-on-primary font-label-md text-label-md px-stack-md py-2 rounded transition-all hover:bg-deep-navy active:opacity-80">
+    Регистрация
+</button>
+</nav>
+<div class="md:hidden flex items-center">
+<span class="material-symbols-outlined text-industrial-blue cursor-pointer">menu</span>
+</div>
+</div>
+</header>
+<!-- Main Content: Login Form -->
+<main class="flex-grow flex items-center justify-center px-margin-mobile md:px-0 py-stack-lg relative overflow-hidden">
+<!-- Subtle Atmospheric Background Asset -->
+<div class="absolute inset-0 pointer-events-none opacity-20 z-0">
+
+</div>
+<div class="z-10 w-full max-w-[480px]">
+<!-- Login Card (Level 1 Surface) -->
+<div class="bg-surface-white border border-border-gray p-stack-lg rounded shadow-[0px_4px_12px_rgba(1,5,39,0.05)]">
+<div class="text-center mb-stack-lg">
+<h1 class="font-headline-lg text-headline-lg text-industrial-blue mb-2">Вход в аккаунт</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Добро пожаловать. Пожалуйста, введите свои данные.</p>
+</div>
+<form action="#" class="space-y-stack-md">
+<!-- Email Field -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant" for="email">Электронная почта</label>
+<input class="w-full bg-surface-white border border-border-gray rounded px-stack-md py-3 font-body-sm text-body-sm focus:border-industrial-blue input-focus-glow transition-all placeholder:text-outline-variant" id="email" placeholder="example@ksm.kz" type="email"/>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface-variant" for="password">Пароль</label>
+<a class="font-label-sm text-label-sm text-industrial-blue hover:underline" href="#">Забыли пароль?</a>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-white border border-border-gray rounded px-stack-md py-3 font-body-sm text-body-sm focus:border-industrial-blue input-focus-glow transition-all placeholder:text-outline-variant" id="password" placeholder="••••••••" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-industrial-blue transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+</div>
+</div>
+<!-- Login Button -->
+<div class="pt-2">
+<button class="w-full bg-industrial-blue text-on-primary py-3.5 rounded font-label-md text-label-md hover:bg-deep-navy active:opacity-90 transition-all" type="submit">
+                            Войти
+                        </button>
+</div>
+<!-- Divider -->
+<div class="relative flex py-2 items-center">
+<div class="flex-grow border-t border-border-gray"></div>
+<span class="flex-shrink mx-4 font-label-sm text-label-sm text-on-surface-variant">или войти через</span>
+<div class="flex-grow border-t border-border-gray"></div>
+</div>
+<!-- Social Logins -->
+<div class="grid grid-cols-2 gap-stack-md">
+<button class="flex items-center justify-center gap-2 border border-border-gray rounded py-2.5 hover:bg-surface-container-low transition-colors" type="button">
+<img alt="Google" class="w-4 h-4" data-alt="Official Google favicon icon logo in a clean minimalist style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnyKRnGITZldkGuXlmFj0f5Qi8hZbh_9KokeOrnMydTQ_AjULB8KIoD-r31QFDwXTbsAZMetOtkrEUNQ8jfZ8P5XagRRp6tBhA6VTyhptMj4fOcgqN4IFYw0zXOeq4SB1yscJKZLB_ydNAQ2ohduANkmIx1xBc7a7oNhsWhvNF0-W6hCZ5FpnDhrOi_OesYuT0BOjpQhENd8YtdtJYvGrWi4uKY9VwJh9uP7wBsRIA8voBFWft-mPN9IV6GjnNFetjylzHdZGeKfw"/>
+<span class="font-label-md text-label-md text-on-surface-variant">Google</span>
+</button>
+<button class="flex items-center justify-center gap-2 border border-border-gray rounded py-2.5 hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px] text-industrial-blue">badge</span>
+<span class="font-label-md text-label-md text-on-surface-variant">ID</span>
+</button>
+</div>
+</form>
+<!-- Footer Link -->
+<div class="mt-stack-lg pt-stack-lg border-t border-border-gray text-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                        Еще нет аккаунта? 
+                        <a class="font-label-md text-label-md text-industrial-blue hover:underline font-bold transition-all" href="registration.html">Зарегистрироваться</a>
+</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full mt-auto bg-surface-container-low border-t border-border-gray">
+<div class="flex flex-col md:flex-row justify-between items-center py-stack-lg px-margin-desktop max-w-container-max-width mx-auto">
+<div class="mb-stack-md md:mb-0">
+<span class="font-label-md text-label-md font-bold text-industrial-blue">ksm.kz</span>
+<p class="mt-2 font-body-sm text-body-sm text-on-surface-variant">© 2024 ksm.kz. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-stack-lg">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-industrial-blue underline transition-all duration-200" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-industrial-blue underline transition-all duration-200" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-industrial-blue underline transition-all duration-200" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions for form feedback
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            const originalText = btn.innerText;
+            btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[20px]">progress_activity</span>';
+            btn.classList.add('opacity-80', 'cursor-not-allowed');
+            
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+                btn.classList.remove('opacity-80', 'cursor-not-allowed');
+            }, 1500);
+        });
+
+        // Password visibility toggle logic
+        const toggleBtn = document.querySelector('button[type="button"] span.material-symbols-outlined');
+        const passInput = document.getElementById('password');
+        if (toggleBtn && passInput) {
+            toggleBtn.parentElement.addEventListener('click', () => {
+                const isPassword = passInput.type === 'password';
+                passInput.type = isPassword ? 'text' : 'password';
+                toggleBtn.innerText = isPassword ? 'visibility_off' : 'visibility';
+            });
+        }
+    </script>
+</body></html>
